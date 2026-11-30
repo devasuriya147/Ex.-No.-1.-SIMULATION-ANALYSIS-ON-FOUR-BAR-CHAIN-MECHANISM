@@ -55,11 +55,6 @@
 
 <img width="1293" height="572" alt="image" src="https://github.com/user-attachments/assets/5fd1ea25-cae6-404d-bf32-6a14e53fed20" />
 
-## Output:
-
-
-### Name:DEVASURYA M
-### Register Number: 212225230048
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
